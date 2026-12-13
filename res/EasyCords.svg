@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="101.6mm" height="128.5mm" viewBox="0 0 101.6 128.5">
+  <defs>
+    <style>
+      .bg { fill: #1f252b; }
+      .title { font: 700 4.2px sans-serif; fill: #f2f2f2; }
+      .sub { font: 2.6px sans-serif; fill: #d4dde4; }
+      .label { font: 3px sans-serif; fill: #dbe3ea; }
+    </style>
+  </defs>
+  <rect class="bg" x="0" y="0" width="101.6" height="128.5"/>
+  <text class="title" x="50.8" y="4.2" text-anchor="middle">EasyCords</text>
+
+  <text class="label" x="50.8" y="27.2" text-anchor="middle">Root Note</text>
+  <text class="label" x="50.8" y="37.3" text-anchor="middle">Root CV In</text>
+  <text class="label" x="50.8" y="47.5" text-anchor="middle">Mode</text>
+  <text class="label" x="50.8" y="57.7" text-anchor="middle">Gate In</text>
+  <text class="label" x="50.8" y="67.8" text-anchor="middle">Learn</text>
+  <text class="label" x="50.8" y="78" text-anchor="middle">Inversion</text>
+  <text class="label" x="50.8" y="88.2" text-anchor="middle">Detune/Spread</text>
+  <text class="label" x="50.8" y="98.3" text-anchor="middle">Bypass</text>
+  <text class="label" x="50.8" y="108.4" text-anchor="middle">Output Mode</text>
+  <text class="label" x="50.8" y="17" text-anchor="middle">Chord Out</text>
+
+  <text class="sub" x="50.8" y="124" text-anchor="middle">Warrior Audio Labs</text>
+</svg>
