@@ -1,10 +1,6 @@
 # EasyCords
 
-<!-- OWNER DESCRIPTION TEXT GOES HERE: the module owner will type/paste the
-     description of what this module is. The agent replaces this comment block
-     with that verbatim text. Everything below is written by the agent. -->
-
-_Placeholder — module description to be supplied by the owner._
+This is Easy Chords, a VCV Rack  plugin. I made it because I wanted a way to do chords in VCV rack where I could select chords from a preset list of chords and chord types. This plugin is completely accessible with rack access and should be compatible to blind users using screen readers. It was vibe coded with AI, open code specifically. I am not a software developer and I do not claim to be. Feel free to enjoy the plugin. If you are a user, enjoy it and if there's any bugs or errors, please let me know. If you are a developer and feel that you can make a contribution to the plugin in any meaningful way, please feel free to submit your contributions for review. Thank you very much for reading and enjoy this plugin.
 
 An accessible polyphonic chord generator for VCV Rack 2, built with
 RackAccess compatibility first. It takes a root note — from the Root Note knob
